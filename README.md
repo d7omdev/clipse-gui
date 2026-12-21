@@ -1,5 +1,10 @@
 # Clipse GUI
 
+> **This project is archived and succeeded by [Stashd](https://github.com/d7omdev/stashd).**
+> Stashd is the same idea rebuilt from scratch: a fast native clipboard manager for Linux with a popup at your cursor, search, pins, a tray icon and themes. It no longer needs the clipse CLI or Python. No further development will happen here.
+>
+> To bring your history over: `stashd import-clipse`
+
 A GTK3 GUI for the [clipse](https://github.com/savedra1/clipse) clipboard manager.
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I2I01BJB4B)
